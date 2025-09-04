@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "restore": {
+    "F:\\Users\\blackphoenix\\Desktop\\kz\\windows forms\\windows forms.csproj": {}
+  },
+  "projects": {
+    "F:\\Users\\blackphoenix\\Desktop\\kz\\windows forms\\windows forms.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\Users\\blackphoenix\\Desktop\\kz\\windows forms\\windows forms.csproj",
+        "projectName": "windows forms",
+        "projectPath": "F:\\Users\\blackphoenix\\Desktop\\kz\\windows forms\\windows forms.csproj",
+        "packagesPath": "D:\\Users\\sarso.DESKTOP-V1CC0GP\\.nuget\\packages\\",
+        "outputPath": "F:\\Users\\blackphoenix\\Desktop\\kz\\windows forms\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "D:\\Users\\sarso.DESKTOP-V1CC0GP\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.Data.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "System.Data.SQLite": {
+              "target": "Package",
+              "version": "[2.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "D:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
